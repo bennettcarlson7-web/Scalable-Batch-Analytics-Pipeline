@@ -1,0 +1,15 @@
+name: scalable_batch_analytics
+version: "1.0.0"
+config-version: 2
+profile: scalable_batch_analytics
+
+model-paths: ["models"]
+test-paths: ["tests"]
+clean-targets: ["target", "dbt_packages"]
+
+models:
+  scalable_batch_analytics:
+    staging:
+      +materialized: view
+    marts:
+      +materialized: incremental

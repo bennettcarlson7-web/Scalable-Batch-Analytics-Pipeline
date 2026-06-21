@@ -1,0 +1,12 @@
+version: 2
+
+models:
+  - name: fct_daily_event_metrics
+    description: Final analytics table for daily activity and revenue.
+    columns:
+      - name: event_date
+        tests: [not_null]
+      - name: event_count
+        tests: [not_null]
+      - name: total_amount
+        tests: [not_null]

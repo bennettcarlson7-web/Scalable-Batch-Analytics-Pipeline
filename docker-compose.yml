@@ -1,0 +1,16 @@
+services:
+  airflow:
+    image: apache/airflow:3.0.3
+    user: "${AIRFLOW_UID:-50000}:0"
+    environment:
+      AIRFLOW__CORE__LOAD_EXAMPLES: "false"
+      AIRFLOW__CORE__EXECUTOR: LocalExecutor
+    volumes:
+      - ./:/opt/airflow/project
+      - ./airflow/dags:/opt/airflow/dags
+    working_dir: /opt/airflow/project
+    command: >
+      bash -c "pip install --no-cache-dir -r requirements.txt &&
+      airflow standalone"
+    ports:
+      - "8080:8080"

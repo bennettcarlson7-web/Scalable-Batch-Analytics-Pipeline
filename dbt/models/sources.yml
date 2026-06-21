@@ -1,0 +1,10 @@
+version: 2
+
+sources:
+  - name: lake
+    meta:
+      external_location: "../data/lake/{name}/*.parquet"
+    tables:
+      - name: daily_event_metrics
+        meta:
+          external_location: "../data/lake/gold/daily_event_metrics/**/*.parquet"

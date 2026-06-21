@@ -1,0 +1,7 @@
+event_id,user_id,event_type,event_ts,amount,country
+e1,u1,purchase,2026-06-19T10:00:00Z,120.50,US
+e2,u2,view,2026-06-19T11:00:00Z,0,US
+e3,u1,purchase,2026-06-20T09:30:00Z,75.00,CA
+e4,u3,signup,2026-06-20T12:15:00Z,0,GB
+e5,u2,purchase,2026-06-21T08:00:00Z,49.99,US
+e6,u4,purchase,2026-06-21T09:00:00Z,220.00,DE

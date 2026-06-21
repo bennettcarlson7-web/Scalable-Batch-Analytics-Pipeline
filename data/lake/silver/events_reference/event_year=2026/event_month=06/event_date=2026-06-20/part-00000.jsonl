@@ -1,0 +1,2 @@
+{"event_id": "e3", "user_id": "u1", "event_type": "purchase", "event_ts": "2026-06-20T09:30:00Z", "amount": 75.0, "country": "CA", "ingested_at": "2026-06-21T14:53:41.716673+00:00", "processed_at": "2026-06-21T14:53:41.718051+00:00"}
+{"event_id": "e4", "user_id": "u3", "event_type": "signup", "event_ts": "2026-06-20T12:15:00Z", "amount": 0.0, "country": "GB", "ingested_at": "2026-06-21T14:53:41.716677+00:00", "processed_at": "2026-06-21T14:53:41.718053+00:00"}

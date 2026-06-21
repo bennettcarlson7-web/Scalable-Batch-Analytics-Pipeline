@@ -1,0 +1,14 @@
+version: 2
+
+models:
+  - name: stg_daily_event_metrics
+    columns:
+      - name: event_date
+        tests: [not_null]
+      - name: country
+        tests: [not_null]
+      - name: event_type
+        tests:
+          - not_null
+          - accepted_values:
+              values: ['purchase', 'view', 'signup']

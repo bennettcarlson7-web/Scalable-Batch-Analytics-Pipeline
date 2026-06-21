@@ -1,0 +1,31 @@
+{
+  "passed": true,
+  "row_count": 6,
+  "checks": [
+    {
+      "name": "row_count_positive",
+      "passed": true,
+      "value": 6
+    },
+    {
+      "name": "event_id_unique",
+      "passed": true,
+      "value": 0
+    },
+    {
+      "name": "required_keys_not_null",
+      "passed": true,
+      "value": 0
+    },
+    {
+      "name": "amount_non_negative",
+      "passed": true,
+      "value": 0
+    },
+    {
+      "name": "event_type_allowed",
+      "passed": true,
+      "value": 0
+    }
+  ]
+}

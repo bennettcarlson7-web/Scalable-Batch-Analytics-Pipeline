@@ -1,0 +1,2 @@
+{"event_date": "2026-06-20", "country": "CA", "event_type": "purchase", "event_count": 1, "unique_users": 1, "total_amount": 75.0, "avg_amount": 75.0}
+{"event_date": "2026-06-20", "country": "GB", "event_type": "signup", "event_count": 1, "unique_users": 1, "total_amount": 0.0, "avg_amount": 0.0}
